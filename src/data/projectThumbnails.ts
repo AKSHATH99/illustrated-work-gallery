@@ -29,6 +29,9 @@ export const projectMedia: Record<string, ProjectMedia> = {
   },
   "web3-document-verification": { images: ["/images/doc-verify.png"] },
   gitscope: { images: ["/images/project-images/Github-Analyser/main.png"] },
+  "ipl-chase-win-probability": {
+    images: ["/images/project-images/ipl-prediction.png"],
+  },
   "live-coding-platform": { images: ["/images/live-coding.png"] },
 };
 

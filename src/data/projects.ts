@@ -28,6 +28,11 @@ export interface Project {
   sections: ProjectSection[];
   liveUrl: string;
   repoUrl: string;
+  /**
+   * A longer write-up kept somewhere else — a Notion log, for instance. The
+   * detail page links it so the page can stay short instead of restating it.
+   */
+  writeUpUrl: string;
 }
 
 export interface ProjectSection {
@@ -58,6 +63,7 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://socketio-live-mcq.onrender.com/",
     repoUrl: "https://github.com/AKSHATH99/socketio-live-mcq",
+    writeUpUrl: "",
   },
   {
     slug: "gitscope",
@@ -94,6 +100,23 @@ export const projects: Project[] = [
     ],
     liveUrl: "",
     repoUrl: "",
+    writeUpUrl: "",
+  },
+  {
+    slug: "ipl-chase-win-probability",
+    title: "IPL Chase Win Probability",
+    category: "AI / ML · Experiment",
+    description: "A machine-learning experiment on the win probability of an IPL run chase.",
+    tech: [],
+    visible: true,
+    detailPublished: true,
+    overview:
+      "A machine-learning experiment on the win probability of an IPL run chase. The full write-up is in Notion.",
+    sections: [],
+    liveUrl: "",
+    repoUrl: "",
+    writeUpUrl:
+      "https://app.notion.com/p/IPL-Chase-Win-Probability-My-Experiment-Log-4209d1dc940a80b79dccc20deebc5008",
   },
   {
     slug: "web3-document-verification",
@@ -118,6 +141,7 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://doc-verify-alpha.vercel.app/",
     repoUrl: "https://github.com/AKSHATH99/DocVerify",
+    writeUpUrl: "",
   },
   {
     slug: "live-coding-platform",
@@ -142,51 +166,6 @@ export const projects: Project[] = [
     ],
     liveUrl: "https://live-coding-video-chat-platform.onrender.com/",
     repoUrl: "https://github.com/AKSHATH99/live-coding-video-chat-platform",
-  },
-  {
-    slug: "guido-mentor-discovery",
-    title: "GUIDO — Mentor Discovery",
-    category: "Full-Stack · Education",
-    description: "Helps students discover mentors that match their career interests.",
-    tech: ["React", "Node.js", "Express", "Tailwind", "Framer Motion"],
-    visible: true,
-    detailPublished: true,
-    overview:
-      "Helps students discover mentors that match their career interests — matched by domain and goals rather than by who happens to be nearby.",
-    sections: [
-      {
-        title: "The problem",
-        body: "Finding the right mentor is hard. GUIDO matches students with mentors by domain and goals.",
-      },
-      {
-        title: "Who it's for",
-        body: "Student communities, education platforms, mentorship programs.",
-      },
-    ],
-    liveUrl: "https://guido-frontend.vercel.app/",
-    repoUrl: "https://github.com/AKSHATH99/GUIDO",
-  },
-  {
-    slug: "pharm-locator",
-    title: "Pharm-Locator",
-    category: "Web Application · Location",
-    description: "Find nearby medical stores and get the best route to reach them.",
-    tech: ["React", "Tailwind", "OpenStreetMap", "Leaflet"],
-    visible: true,
-    detailPublished: true,
-    overview:
-      "Find nearby medical stores and get the best route to reach them, using OpenStreetMap data and Leaflet.",
-    sections: [
-      {
-        title: "The problem",
-        body: "Finding an open pharmacy quickly can be life-critical. Pharm-Locator surfaces options and routes them in seconds.",
-      },
-      {
-        title: "Who it's for",
-        body: "Healthcare services, local discovery, pharmacy chains, emergency apps.",
-      },
-    ],
-    liveUrl: "https://pharm-locator.vercel.app/",
-    repoUrl: "https://github.com/AKSHATH99/locator",
+    writeUpUrl: "",
   },
 ];

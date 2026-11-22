@@ -79,7 +79,16 @@ export const learningTopics: LearningTopic[] = [
     entries: [
       {
         kind: "post",
+        title: "IPL Chase Win Probability",
+        description: "A machine-learning experiment on the win probability of an IPL run chase.",
+        url: "https://app.notion.com/p/IPL-Chase-Win-Probability-My-Experiment-Log-4209d1dc940a80b79dccc20deebc5008",
+        image: "/images/project-images/ipl-prediction.jpeg",
+      },
+      {
+        kind: "post",
         title: "Railway Ticket Confirmation Prediction",
+        description:
+          "A machine-learning experiment on predicting whether a railway ticket will be confirmed.",
         url: "https://app.notion.com/p/Railway-Ticket-Confirmation-Prediction-3e09d1dc940a806986fbe654cfb26d4a",
       },
     ],

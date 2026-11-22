@@ -65,7 +65,9 @@ function Entries({ topic }: { topic: LearningTopic }) {
         return (
           <div key={group.label}>
             <h4 className="font-mono text-[10.5px] text-muted-foreground/70">{group.label}</h4>
-            <ul className="spotlight mt-2 space-y-2.5">
+            {/* Entries are told apart by a hairline rule rather than by whitespace
+                alone: without it a short entry reads as the heading of the next. */}
+            <ul className="spotlight mt-2 [&>li+li]:mt-2.5 [&>li+li]:border-t [&>li+li]:border-border/70 [&>li+li]:pt-2.5">
               {entries.map((entry) => (
                 <EntryRow
                   key={entry.kind + ":" + ("title" in entry ? entry.title : entry.body)}

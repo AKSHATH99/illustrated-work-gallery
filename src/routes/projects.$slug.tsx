@@ -92,8 +92,18 @@ function ProjectPage() {
           </section>
         ))}
 
-        {project.liveUrl || project.repoUrl ? (
+        {project.liveUrl || project.repoUrl || project.writeUpUrl ? (
           <div className="mt-10 flex flex-wrap gap-3">
+            {project.writeUpUrl ? (
+              <a
+                href={project.writeUpUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-md border border-border px-4 py-2 text-[13px] text-foreground transition-colors hover:border-accent/60"
+              >
+                Read the write-up ↗
+              </a>
+            ) : null}
             {project.liveUrl ? (
               <a
                 href={project.liveUrl}

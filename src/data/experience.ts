@@ -18,11 +18,12 @@ export const experience: ExperienceEntry[] = [
     company: "Favhiker — Delnie",
     dateRange: "Nov 2025 — Present",
     description:
-      "I work across the stack on a real product — building scalable web applications with Next.js and NestJS, and staying with features from implementation through to the way they feel in the browser.",
+      "FavHiker Business: Multi-Business Management Platform — a multi-tenant SaaS platform for many kinds of businesses, focused on restaurant operations. Tech stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query; Node.js, Express, MongoDB, Socket.io; OpenAI; AWS, Terraform, GitHub Actions, Jest, Vitest, Playwright.",
     points: [
-      "Building scalable web applications with Next.js and NestJS.",
-      "Shipping features, fixing bugs, and improving performance for a product team.",
-      "Refining UI and UX as part of the same cycle, not as an afterthought.",
+      "Owned and built Favhiker's SaaS platform from scratch, end to end: a restaurant operations suite (POS, order management, QR table and captain ordering, table and waitlist management, KOT/KDS, AI menu extraction from photos, menu management and designer, daily specials, catering and drive-in orders, guest feedback, restaurant analytics) with real-time order flow over Socket.io.",
+      "Built delivery rider management and a rider companion web app where riders accept orders, verify pickup and drop-off, track earnings and payouts, with live updates and offline sync.",
+      "Added marketing tools (campaigns and coupons) and role-based access control (RBAC) for staff.",
+      "Maintained AWS hosting (ECS, CloudFront, S3) with Terraform and CI/CD on GitHub Actions.",
     ],
   },
   {

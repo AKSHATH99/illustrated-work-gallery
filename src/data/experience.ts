@@ -18,11 +18,11 @@ export const experience: ExperienceEntry[] = [
     company: "Favhiker — Delnie",
     dateRange: "Nov 2025 — Present",
     description:
-      "I work across the stack on a real product — building scalable web applications with Next.js and NestJS, and staying with features from implementation through to the way they feel in the browser.",
+      "Favhiker Business: multi-tenant SaaS platform for restaurants and other businesses. Tech stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query, Node.js, Express, MongoDB, Socket.io, OpenAI, AWS, Terraform, GitHub Actions, Jest, Vitest, Playwright.",
     points: [
-      "Building scalable web applications with Next.js and NestJS.",
-      "Shipping features, fixing bugs, and improving performance for a product team.",
-      "Refining UI and UX as part of the same cycle, not as an afterthought.",
+      "Owned and built the platform from scratch, end to end: POS, QR table and captain ordering, KOT/KDS, table booking, AI menu extraction from photos, and analytics, with real-time order flow over Socket.IO.",
+      "Built a delivery rider app with live order assignment, pickup/drop-off verification, earnings tracking, and offline sync.",
+      "Added marketing tools (campaigns, coupons) and role-based access control, and ran AWS hosting (ECS, CloudFront, S3) with Terraform and CI/CD.",
     ],
   },
   {

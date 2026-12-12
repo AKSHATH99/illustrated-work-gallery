@@ -78,8 +78,4 @@ export const techGroups: TechGroup[] = [
       "Tree-sitter",
     ],
   },
-  {
-    title: "Testing",
-    items: ["Jest", "Vitest", "Playwright"],
-  },
 ];

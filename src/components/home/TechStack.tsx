@@ -7,7 +7,7 @@ export function TechStack() {
     <section id="stack" className="scroll-mt-20 border-t border-border py-14 md:py-16">
       <SectionHeading
         icon={Layers}
-        title="What I work with."
+        title="What I've worked with."
         intro="The tools behind the projects above — picked because I've shipped something real with them, not because they looked good on a list."
       />
 

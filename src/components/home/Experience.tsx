@@ -10,6 +10,22 @@ import { experience } from "@/data/experience";
  */
 const READING_LINE = "-37% 0px -62% 0px";
 
+/**
+ * Renders `**bold**` spans in the copy, so the keywords of a line can be
+ * spotted without reading the whole thing.
+ */
+function emphasize(text: string) {
+  return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <strong key={index} className="font-medium text-foreground">
+        {part.slice(2, -2)}
+      </strong>
+    ) : (
+      part
+    ),
+  );
+}
+
 /** Which entry the reading line is inside. Entries hand over at their border. */
 function useFocusedEntry() {
   const listRef = useRef<HTMLOListElement>(null);
@@ -80,37 +96,37 @@ export function Experience() {
               />
               <div data-scroll-reveal>
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <h3 className="text-[15px] font-medium tracking-tight text-foreground">
-                  {entry.role}
-                  {entry.company ? (
-                    <span className="font-normal text-muted-foreground"> · {entry.company}</span>
+                  <h3 className="text-[15px] font-medium tracking-tight text-foreground">
+                    {entry.role}
+                    {entry.company ? (
+                      <span className="font-normal text-muted-foreground"> · {entry.company}</span>
+                    ) : null}
+                  </h3>
+                  {entry.dateRange ? (
+                    <p className="shrink-0 whitespace-nowrap font-mono text-[11px] text-muted-foreground/85">
+                      {entry.dateRange}
+                    </p>
                   ) : null}
-                </h3>
-                {entry.dateRange ? (
-                  <p className="shrink-0 whitespace-nowrap font-mono text-[11px] text-muted-foreground/85">
-                    {entry.dateRange}
-                  </p>
+                </div>
+                <p className="mt-2.5 max-w-[620px] text-[14px] leading-[1.65] text-muted-foreground">
+                  {emphasize(entry.description)}
+                </p>
+                {entry.points.length > 0 ? (
+                  <ul className="mt-3.5 space-y-2">
+                    {entry.points.map((point) => (
+                      <li
+                        key={point}
+                        className="flex gap-2.5 text-[13.5px] leading-relaxed text-muted-foreground"
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="mt-[9px] h-px w-2.5 shrink-0 bg-muted-foreground/35"
+                        />
+                        {emphasize(point)}
+                      </li>
+                    ))}
+                  </ul>
                 ) : null}
-              </div>
-              <p className="mt-2.5 max-w-[620px] text-[14px] leading-[1.65] text-muted-foreground">
-                {entry.description}
-              </p>
-              {entry.points.length > 0 ? (
-                <ul className="mt-3.5 space-y-2">
-                  {entry.points.map((point) => (
-                    <li
-                      key={point}
-                      className="flex gap-2.5 text-[13.5px] leading-relaxed text-muted-foreground"
-                    >
-                      <span
-                        aria-hidden="true"
-                        className="mt-[9px] h-px w-2.5 shrink-0 bg-muted-foreground/35"
-                      />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
               </div>
             </li>
           );

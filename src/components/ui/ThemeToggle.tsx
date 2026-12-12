@@ -3,9 +3,8 @@ import { Moon, Sun } from "lucide-react";
 import { transitionTheme } from "@/lib/themeTransition";
 
 /**
- * Manual light/dark toggle. System preference is applied on first visit by
- * the pre-hydration script in src/routes/__root.tsx; a manual choice is
- * persisted and wins from then on.
+ * Manual light/dark toggle. Dark is the default on first visit; a manual
+ * choice is persisted in src/routes/__root.tsx and wins from then on.
  *
  * Switching is animated: the page blurs under a sheet of the incoming theme
  * that is drawn from this button (see src/lib/themeTransition.ts).

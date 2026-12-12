@@ -38,8 +38,8 @@ function Home() {
       <Intro />
       <Experience />
       <SelectedWork />
-      <TechStack />
       <LearningLog />
+      <TechStack />
       <FindMe />
     </SiteShell>
   );

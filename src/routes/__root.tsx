@@ -117,9 +117,9 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en" suppressHydrationWarning>
       <head>
         <HeadContent />
-        {/* Apply the persisted (or system) theme before first paint to avoid
-            a flash of the wrong theme. */}
-        <ScriptOnce>{`(function(){try{var s=localStorage.getItem('akshath-theme');var d=s?s==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.classList.toggle('dark',d);}catch(e){}})();`}</ScriptOnce>
+        {/* Apply the persisted theme — dark by default — before first paint to
+            avoid a flash of the wrong theme. */}
+        <ScriptOnce>{`(function(){try{var s=localStorage.getItem('akshath-theme');var d=s?s==='dark':true;document.documentElement.classList.toggle('dark',d);}catch(e){}})();`}</ScriptOnce>
       </head>
       <body>
         {children}

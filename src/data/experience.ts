@@ -18,7 +18,7 @@ export const experience: ExperienceEntry[] = [
     company: "Favhiker — Delnie",
     dateRange: "Nov 2025 — Present",
     description:
-      "Favhiker Business: multi-tenant SaaS platform for restaurants and other businesses. Tech stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query · Node.js, Express, MongoDB, Socket.io · OpenAI · AWS, Terraform, GitHub Actions · Jest, Vitest, Playwright.",
+      "Favhiker Business: multi-tenant SaaS platform for restaurants and other businesses. Tech stack: React, TypeScript, Vite, Tailwind CSS, shadcn/ui, TanStack Query · Node.js, Express, MongoDB, Socket.io · OpenAI · AWS, Terraform, GitHub Actions.",
     points: [
       "Owned and built the platform from scratch, end to end: POS, QR table and captain ordering, KOT/KDS, table booking, AI menu extraction from photos, and analytics, with real-time order flow over Socket.IO.",
       "Built a delivery rider app with live order assignment, pickup/drop-off verification, earnings tracking, and offline sync.",
